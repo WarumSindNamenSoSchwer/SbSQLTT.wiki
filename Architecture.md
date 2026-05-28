@@ -49,15 +49,19 @@
 
 **Wichtige Eigenschaft:** SQL-Abfragen der Schüler verlassen niemals den Browser. Das Backend sieht nur Fortschrittsdaten, nie die rohen Queries. Privacy-Win für deutsche Schulen.
 
-### Aktueller Stand (v0.4.0-alpha)
+### Aktueller Stand (v0.4.0-alpha, live unter https://sbsqltt.jmestudio.de)
 
-- ✅ SvelteKit + Tailwind Setup
-- ✅ Design-Tokens, Light/Dark-Theme
-- ✅ Routen: Landing, Catalog, Lesson, Docs-Stub, Impressum, Datenschutz, 404
-- ✅ Mock-SQL-Engine
-- ⏳ PGlite-Integration (noch nicht)
-- ⏳ Supabase-Anbindung (noch nicht)
-- ⏳ Lehrer-Dashboard (Phase 3)
+- ✅ SvelteKit + Tailwind Setup, gehostet auf Vercel (Region Frankfurt)
+- ✅ Design-Tokens, Light/Dark-Theme (Light als Default)
+- ✅ Routen: Landing, Catalog, Lesson, Docs-Stub, Impressum, Datenschutz, Hinweise für Lehrkräfte, 404
+- ✅ Mock-SQL-Engine mit Books-Tabelle
+- ✅ Login-Modal mit Rollen-Switch (Schüler:in / Lehrkraft)
+- ✅ Lehrer-Dashboard komplett: Klassen-Übersicht, Schüler-Matrix, „hängt fest"-Anzeige, Schüler-Drawer, Aufgaben-Freischaltung, E-Mail- und QR-Code-Modal, Klassen-Einstellungen, globale Lehrer-Settings (alles noch mit Demo-Daten)
+- ✅ Consent-Banner, selbst gehostete Fonts (Inter, JetBrains Mono)
+- ⏳ PGlite-Integration (ersetzt die Mock-Engine)
+- ⏳ Supabase-Anbindung (echte Magic-Link-Auth, Fortschritts-Sync, Lehrer-Daten persistent)
+- ⏳ Vollständige Lektions-Bibliothek (aktuell eine ausgearbeitete Lektion)
+- ⏳ DB-Design-Modus („eigenes Schema mitbringen")
 
 ### Verzeichnis-Struktur
 
@@ -128,15 +132,19 @@ src/
 
 **Key property:** student SQL queries never leave the browser. The backend only sees progress metadata, never the raw queries. Privacy win for German school context.
 
-### Current state (v0.4.0-alpha)
+### Current state (v0.4.0-alpha, live at https://sbsqltt.jmestudio.de)
 
-- ✅ SvelteKit + Tailwind setup
-- ✅ Design tokens, light/dark theme
-- ✅ Routes: landing, catalog, lesson, docs stub, Impressum, Datenschutz, 404
-- ✅ Mock SQL engine
-- ⏳ PGlite integration (not yet)
-- ⏳ Supabase wiring (not yet)
-- ⏳ Teacher dashboard (Phase 3)
+- ✅ SvelteKit + Tailwind setup, hosted on Vercel (Frankfurt region)
+- ✅ Design tokens, light/dark theme (light by default)
+- ✅ Routes: landing, catalog, lesson, docs stub, Impressum, Datenschutz, Hinweise für Lehrkräfte, 404
+- ✅ Mock SQL engine with Books table
+- ✅ Login modal with role switch (Student / Teacher)
+- ✅ Teacher dashboard fully built: class overview, student matrix, "stuck now" strip, student drawer, assignment unlocking, email + QR share modals, per-class settings, global teacher settings (all currently demo data)
+- ✅ Consent banner, self-hosted fonts (Inter, JetBrains Mono)
+- ⏳ PGlite integration (replaces the mock engine)
+- ⏳ Supabase wiring (real magic-link auth, progress sync, persisted teacher data)
+- ⏳ Full lesson library (currently one fleshed-out lesson)
+- ⏳ DB-design mode ("bring your own schema")
 
 ### Directory layout
 
