@@ -58,6 +58,7 @@
 - ✅ Login-Modal mit Rollen-Switch (Schüler:in / Lehrkraft)
 - ✅ Lehrer-Dashboard komplett: Klassen-Übersicht, Schüler-Matrix, „hängt fest"-Anzeige, Schüler-Drawer, Aufgaben-Freischaltung, E-Mail- und QR-Code-Modal, Klassen-Einstellungen, globale Lehrer-Settings (alles noch mit Demo-Daten)
 - ✅ Consent-Banner, selbst gehostete Fonts (Inter, JetBrains Mono)
+- ⏳ **Mobile-Optimierung** (Lektion + Lehrer-Bereich auf Smartphone und Tablet bedienbar) — aktuelles Top-Ziel
 - ⏳ PGlite-Integration (ersetzt die Mock-Engine)
 - ⏳ Supabase-Anbindung (echte Magic-Link-Auth, Fortschritts-Sync, Lehrer-Daten persistent)
 - ⏳ Vollständige Lektions-Bibliothek (aktuell eine ausgearbeitete Lektion)
@@ -141,6 +142,7 @@ src/
 - ✅ Login modal with role switch (Student / Teacher)
 - ✅ Teacher dashboard fully built: class overview, student matrix, "stuck now" strip, student drawer, assignment unlocking, email + QR share modals, per-class settings, global teacher settings (all currently demo data)
 - ✅ Consent banner, self-hosted fonts (Inter, JetBrains Mono)
+- ⏳ **Mobile optimization** (lesson runner + teacher area must feel right on phone and tablet) — current top goal
 - ⏳ PGlite integration (replaces the mock engine)
 - ⏳ Supabase wiring (real magic-link auth, progress sync, persisted teacher data)
 - ⏳ Full lesson library (currently one fleshed-out lesson)
